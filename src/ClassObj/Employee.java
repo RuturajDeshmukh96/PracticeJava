@@ -20,6 +20,7 @@ public class Employee {
         System.out.println("The salary of this emp2 is : " + salary);
     }
 
+
 }
 class EmployeeData{
     public static void main (String [] args ){
