@@ -9,6 +9,7 @@ public class Ak_47 {
         System.out.println("Arrays");
     }
 }
+
 class Run {
 
     public static void main(String[] args) {
