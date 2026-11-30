@@ -8,6 +8,7 @@ public class Ak_47 {
     }
 }
 class Run {
+
     public static void main(String[] args) {
 
         ArrayList<Ak_47> go = new ArrayList<>();
