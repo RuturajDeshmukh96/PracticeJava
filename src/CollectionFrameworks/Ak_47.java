@@ -12,7 +12,7 @@ public class Ak_47 {
 
 class Run {
 
-    public static void main(String[] args) {
+  public static void main(String[] args) {
 
         ArrayList<Ak_47> go = new ArrayList<>();
         Ak_47 a = new Ak_47("rutu");
