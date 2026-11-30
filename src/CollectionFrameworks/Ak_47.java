@@ -1,5 +1,7 @@
 package CollectionFrameworks;
 import java.util.ArrayList;
+
+
 public class Ak_47 {
     String name;
     public Ak_47 (String name ){
