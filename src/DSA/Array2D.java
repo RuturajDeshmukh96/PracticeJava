@@ -1,6 +1,7 @@
     package DSA;
     import java.util.*;
     public class Array2D {
+
         static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
             System.out.println("enter rows number");
