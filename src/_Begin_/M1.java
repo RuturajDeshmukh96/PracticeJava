@@ -9,7 +9,8 @@ public class M1 {
  for (int i = 0  ; i < 10 ; i++){
 
      x = i+ x;
+     System.out.println(x);
  }
-        System.out.println(x);
+        //System.out.println(x);
 }
 }
