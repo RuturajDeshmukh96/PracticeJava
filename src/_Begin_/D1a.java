@@ -9,7 +9,7 @@ public class D1a {
         for (int i = 1; i <= 5; i++) {
 
             fact = fact * i  ;
-            System.out.println(fact);
+            System.out.println(i);
         }
     }
 }
