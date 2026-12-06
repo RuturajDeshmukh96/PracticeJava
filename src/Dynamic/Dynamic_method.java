@@ -19,6 +19,7 @@ class Smartphone extends Phone {
         System.out.println("Turning on SmartPhonne ");
     }
 }
+
 public class Dynamic_method {
     public  static void main (String [] args ){
         Phone p1 = new Smartphone();
