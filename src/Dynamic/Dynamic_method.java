@@ -10,6 +10,7 @@ class Phone {
         System.out.println("Turning on Phonne ");
     }
 }
+
 class Smartphone extends Phone {
 
     public void smartPhone () {
