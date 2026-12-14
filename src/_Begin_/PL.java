@@ -9,7 +9,7 @@ public class PL {
     if (costprice >= sellprice) {
         System.out.println("loss of ---> "+ (costprice-sellprice));
     }else {
-        System.out.println("Profit of ---> " + (costprice-sellprice));
+        System.out.println("Profit of ---> " + (sellprice-costprice));
     }
     }
 }
