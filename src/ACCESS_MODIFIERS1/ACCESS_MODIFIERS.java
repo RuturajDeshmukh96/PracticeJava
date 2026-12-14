@@ -7,12 +7,15 @@ public class ACCESS_MODIFIERS {
     public void  setcarname(String name ) {
         this.carname = name;
     }
+
     public  String getCarname () {
         return carname;
     }
 
+
     public static void main(String [] arg ){
         ACCESS_MODIFIERS s = new ACCESS_MODIFIERS();
+
         s.setcarname("Supraaa     ...");
         System.out.println(s.getCarname());
     }
