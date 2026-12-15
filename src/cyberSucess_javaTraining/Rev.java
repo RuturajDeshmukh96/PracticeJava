@@ -9,6 +9,7 @@ public class Rev {
         Rev d = new Rev();
 
         for (int i = 1; i <= 10; i++) {
+
             d.check(i);
         }
 
