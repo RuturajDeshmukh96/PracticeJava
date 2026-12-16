@@ -1,0 +1,5 @@
+upper : 5
+lower : 37
+Digits : 4
+Special char  : 5
+Total char  : 63
