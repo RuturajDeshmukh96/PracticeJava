@@ -51,8 +51,6 @@ public class FileReport {
                 w.close();
 
             }
-
-
         }
         System.out.println("Report Done of File handling : ");
     }
