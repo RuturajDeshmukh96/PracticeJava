@@ -1,0 +1,5 @@
+Java Training Practice 2026..!
+UpperCase : 3
+Lowercase : 17
+Special char : 3
+Digits : 4
