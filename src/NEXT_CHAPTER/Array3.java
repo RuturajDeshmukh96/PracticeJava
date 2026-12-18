@@ -1,9 +1,9 @@
-package NEXT_CHAPTER;
+package NEXT_CHAPTER; // folder package name
 
 
 
-public class Array3 {
-    public static void main (String [] args ){
+public class Array3 { // class for printing array with index numbers
+    public static void main (String [] args ){ // main methd starts execution
 
 
         /*
@@ -18,11 +18,18 @@ public class Array3 {
 
     */
 
-            int[] numbers = {10, 20, 30, 40, 50};
+            int[] numbers = {10, 20, 30, 40, 50}; // creating integer array with 5 values
 
-            System.out.println("Array elements:");
-            for (int i = 0; i < numbers.length; i++) {
-                System.out.println("Element at index " + i + ": " + numbers[i]);
+            System.out.println("Array elements:"); // printing heading line
+            for (int i = 0; i < numbers.length; i++) { // lopp runs from index 0 up to length - 1
+                System.out.println("Element at index " + i + ": " + numbers[i]); // prints index and its value
             }
         }
     }
+
+/*
+This program stores five numbers in an array and prints them with their index positions.
+It uses a standard for loop with counter i starting at 0 up to numbers.length.
+Each time the loop runs, it displays both the current index and the matching element.
+Also has some old commented-out code at the top from earlier practice.
+*/

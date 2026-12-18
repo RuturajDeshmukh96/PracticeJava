@@ -1,5 +1,7 @@
+// NOTE: whole file below is commented out rough practice code for Employee abstraction
 //package oops;
 //import java.util.*;
+// abstract parent class Emply with private name and id plus getters/setters
 //public abstract  class Emply {
 //    private String Name ;
 //    private int Id;
@@ -25,6 +27,7 @@
 //}
 //
 //
+// child class for full time employee extending Emply
 //class FullTimeEmployee extends Emply {
 // private double weeklySalary ;
 // public FullTimeEmployee (String name , int Id, double weeklySalary) {
@@ -39,6 +42,7 @@
 //
 //}
 //
+// first draft of part time employee class trying to override calculatePay
 //class PartTimeEmployee extends  Emply {
 //    private double hoursrate ;
 //    private int hourswork;
@@ -53,6 +57,7 @@
 //       return this.hourswork * this.hourswork;
 //    }
 //}
+// second fixed draft of PartTimeEmployee calulating pay with hourlyRate * hoursWorked
 //class PartTimeEmployee extends Employee {
 //    private double hourlyRate;
 //    private int hoursWorked;
@@ -71,3 +76,10 @@
 //    }
 //}
 //
+
+/*
+ * Summary: This file contains commented-out rough notes on an abstract Emply hierarchy.
+ * It shows the plan for an abstract Emply class with private fields, getters, setters and calculatePay().
+ * Below it are drafts for FullTimeEmployee and PartTimeEmployee overriding calculatePay() for their pay logic.
+ * Keeping it commented out avoids compile errors while saving the early consept drafts.
+ */
