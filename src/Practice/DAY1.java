@@ -1,10 +1,9 @@
 package Practice;
 
-import java.sql.SQLOutput;
-
 public class DAY1 {
     int parent = 15 ;
-    int parent1 = 10 ;
+    int parent1 =
+            10 ;
 
     public void run (){
         int a = 10 ;
