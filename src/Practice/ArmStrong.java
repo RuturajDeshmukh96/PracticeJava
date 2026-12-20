@@ -14,7 +14,6 @@ public class ArmStrong {
             temp = temp/10 ;
 
         }
-
         while (n>0){
             int digit = n%10;
             sum = sum+(int )Math.pow(digit,count);
