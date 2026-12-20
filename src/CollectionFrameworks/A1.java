@@ -19,6 +19,7 @@ class A2 { // second class containing main method
         Go.add(a3); // adding third object to ArrayList
        // Go.add("Rohit");
 
+
         for (A1 d : Go) { // enhanced for-loop going through each A1 object in Go
             System.out.println(d.name); // printing the name field of each object
         }
