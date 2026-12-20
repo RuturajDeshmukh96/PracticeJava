@@ -1,7 +1,7 @@
-package CollectionFrameworks; // package name for collection practice files
+package CollectionFrameworks;
 import java.sql.SQLOutput; // extra import (unused here)
 import java.util.ArrayList; // importing ArrayList from java.util package
-public class A1 { // class A1 representing an item with a name
+public class A1 {
     String name ; // instance varible to store name
     public A1 (String name ){ // constructor to set name when object is created
         this.name = name ; // assigning paramter name to this object's name
@@ -9,8 +9,6 @@ public class A1 { // class A1 representing an item with a name
 }
 class A2 { // second class containing main method
     public static void main(String[] args) { // main method starts here
-
-
         ArrayList<A1> Go = new ArrayList<>(); // creating ArrayList that holds A1 objects
         A1 a = new A1("Ruturaj"); // creating first A1 object
         A1 a2 = new A1("Rajratna"); // creating second A1 object
