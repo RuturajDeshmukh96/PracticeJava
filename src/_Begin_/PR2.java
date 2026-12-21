@@ -14,10 +14,9 @@ public class PR2 {
             }
         }
         if (isprime) {
-            System.out.println("Not a Prime number: ");
+            System.out.println("Prime Number : ");
         } else{
-
-            System.out.println(("Prime number "));
+            System.out.println(("Not a Prime number: "));
         }
     }
 }
