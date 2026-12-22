@@ -7,5 +7,5 @@ public class Student {
     int phone ;
     String emailId;
     int marks  ;
-    
+
 }
