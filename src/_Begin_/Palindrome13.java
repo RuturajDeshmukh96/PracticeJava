@@ -10,7 +10,7 @@ public class Palindrome13 {
 			rev = rev *10+rem;
 			no=no/10;	
 		}
-		System.out.println("The given Number : "+ rev + "  ")
+		System.out.println("The given Number : "+ rev + "  ");
 		
 	if (rev == original ) {
 		System.out.println("Is Palindrome :");
