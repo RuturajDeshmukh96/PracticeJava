@@ -1,8 +1,10 @@
 package Practice;
-
+import java.util.Scanner ;
 public class Prime01 {
 public static void main (String [] args ) {
-	int no = 15 ;
+	System.out.println("Enter A Number To check prime or Not : ");
+	Scanner sc = new Scanner (System.in);
+	int no = sc.nextInt() ;
 	boolean isprime = true ;
 	
 	if (no<1) {
