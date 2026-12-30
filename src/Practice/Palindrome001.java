@@ -18,6 +18,7 @@ public static void main (String [] args) {
 	if (rev == ori) {
 		System.out.println("Palindrome Number : ");
 	}else {
+		
 		System.out.println("Not a Palindrome Number : ");
 	}
 }
